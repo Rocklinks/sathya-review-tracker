@@ -4,57 +4,57 @@
       "id": 1,
       "name": "Tuticorin-1",
       "agm": "Siva",
-      "overall": 8789,
+      "overall": 8800,
       "star_rating": 4.9,
-      "monthly": 290
+      "monthly": 305
     },
     "7": {
       "id": 7,
       "name": "Tirunelveli-1",
       "agm": "John",
-      "overall": 5446,
+      "overall": 5452,
       "star_rating": 4.9,
-      "monthly": 230
+      "monthly": 240
     },
     "28": {
       "id": 28,
       "name": "Thenkasi",
       "agm": "Muthuselvam",
-      "overall": 6653,
+      "overall": 6656,
       "star_rating": 4.9,
-      "monthly": 2250
+      "monthly": 2269
     },
     "18": {
       "id": 18,
       "name": "Karungal-1",
       "agm": "Jeeva",
-      "overall": 1068,
+      "overall": 1061,
       "star_rating": 4.9,
-      "monthly": 34
+      "monthly": 36
     },
     "20": {
       "id": 20,
       "name": "Ramnad",
       "agm": "Seenivasan",
-      "overall": 3048,
+      "overall": 3053,
       "star_rating": 4.8,
-      "monthly": 1390
+      "monthly": 1406
     },
     "25": {
       "id": 25,
       "name": "Sankarankovil-1",
       "agm": "Seenivasan",
-      "overall": 1529,
+      "overall": 1531,
       "star_rating": 4.9,
-      "monthly": 250
+      "monthly": 252
     },
     "2": {
       "id": 2,
       "name": "Tuticorin-2",
       "agm": "Siva",
-      "overall": 7051,
+      "overall": 7060,
       "star_rating": 4.8,
-      "monthly": 84
+      "monthly": 100
     },
     "9": {
       "id": 9,
@@ -62,53 +62,53 @@
       "agm": "John",
       "overall": 1453,
       "star_rating": 4.9,
-      "monthly": 124
+      "monthly": 122
     },
     "32": {
       "id": 32,
       "name": "Sengottai-1",
       "agm": "Muthuselvam",
-      "overall": 885,
+      "overall": 887,
       "star_rating": 4.9,
-      "monthly": 97
+      "monthly": 103
     },
     "34": {
       "id": 34,
       "name": "Virudhunagar",
       "agm": "Venkatesh",
-      "overall": 2397,
+      "overall": 2398,
       "star_rating": 4.8,
-      "monthly": 446
+      "monthly": 451
     },
     "14": {
       "id": 14,
       "name": "Thuckalay-1",
       "agm": "Jeeva",
-      "overall": 1240,
+      "overall": 1241,
       "star_rating": 4.8,
-      "monthly": 845
+      "monthly": 847
     },
     "19": {
       "id": 19,
       "name": "Kovilpatti",
       "agm": "Seenivasan",
-      "overall": 3060,
+      "overall": 3062,
       "star_rating": 4.7,
-      "monthly": 163
+      "monthly": 168
     },
     "26": {
       "id": 26,
       "name": "Kayathar-1",
       "agm": "Seenivasan",
-      "overall": 1352,
+      "overall": 1354,
       "star_rating": 5.0,
-      "monthly": 1156
+      "monthly": 1155
     },
     "29": {
       "id": 29,
       "name": "Thenkasi-2",
       "agm": "Muthuselvam",
-      "overall": 4564,
+      "overall": 4562,
       "star_rating": 5.0,
       "monthly": 1839
     },
@@ -116,17 +116,17 @@
       "id": 35,
       "name": "Virudhunagar-2",
       "agm": "Venkatesh",
-      "overall": 1999,
+      "overall": 2004,
       "star_rating": 4.9,
-      "monthly": 43
+      "monthly": 47
     },
     "36": {
       "id": 36,
       "name": "Aruppukottai",
       "agm": "Venkatesh",
-      "overall": 2315,
+      "overall": 2316,
       "star_rating": 4.8,
-      "monthly": 1134
+      "monthly": 1138
     },
     "4": {
       "id": 4,
@@ -134,23 +134,23 @@
       "agm": "Siva",
       "overall": 653,
       "star_rating": 4.9,
-      "monthly": 43
+      "monthly": 46
     },
     "3": {
       "id": 3,
       "name": "Thiruchendur-1",
       "agm": "Siva",
-      "overall": 1644,
+      "overall": 1645,
       "star_rating": 5.0,
-      "monthly": 74
+      "monthly": 76
     },
     "12": {
       "id": 12,
       "name": "Nagercoil",
       "agm": "Jeeva",
-      "overall": 3689,
+      "overall": 3691,
       "star_rating": 4.8,
-      "monthly": 2405
+      "monthly": 2407
     },
     "17": {
       "id": 17,
@@ -158,47 +158,47 @@
       "agm": "Jeeva",
       "overall": 456,
       "star_rating": 4.9,
-      "monthly": 39
+      "monthly": 40
     },
     "21": {
       "id": 21,
       "name": "Paramakudi",
       "agm": "Seenivasan",
-      "overall": 1860,
+      "overall": 1864,
       "star_rating": 4.9,
-      "monthly": 1072
+      "monthly": 1077
     },
     "31": {
       "id": 31,
       "name": "Puliyankudi-1",
       "agm": "Muthuselvam",
-      "overall": 1289,
+      "overall": 1290,
       "star_rating": 4.9,
-      "monthly": 447
+      "monthly": 450
     },
     "5": {
       "id": 5,
       "name": "Eral-2",
       "agm": "Siva",
-      "overall": 1252,
+      "overall": 1253,
       "star_rating": 4.9,
-      "monthly": 21
+      "monthly": 22
     },
     "6": {
       "id": 6,
       "name": "Udankudi",
       "agm": "Siva",
-      "overall": 2324,
+      "overall": 2326,
       "star_rating": 4.9,
-      "monthly": 45
+      "monthly": 49
     },
     "11": {
       "id": 11,
       "name": "Kalakadu-1",
       "agm": "John",
-      "overall": 15,
+      "overall": 18,
       "star_rating": 5.0,
-      "monthly": 98
+      "monthly": 105
     },
     "13": {
       "id": 13,
@@ -206,7 +206,7 @@
       "agm": "Jeeva",
       "overall": 1306,
       "star_rating": 4.7,
-      "monthly": 83
+      "monthly": 84
     },
     "16": {
       "id": 16,
@@ -220,57 +220,57 @@
       "id": 22,
       "name": "Sayalkudi-1",
       "agm": "Seenivasan",
-      "overall": 860,
+      "overall": 866,
       "star_rating": 4.9,
-      "monthly": 94
+      "monthly": 101
     },
     "23": {
       "id": 23,
       "name": "Villathikullam",
       "agm": "Seenivasan",
-      "overall": 823,
+      "overall": 824,
       "star_rating": 4.8,
-      "monthly": 31
+      "monthly": 33
     },
     "24": {
       "id": 24,
       "name": "Sattur-2",
       "agm": "Seenivasan",
-      "overall": 1107,
+      "overall": 1110,
       "star_rating": 4.8,
-      "monthly": 216
+      "monthly": 217
     },
     "33": {
       "id": 33,
       "name": "Rajapalayam",
       "agm": "Muthuselvam",
-      "overall": 2597,
+      "overall": 2600,
       "star_rating": 4.8,
-      "monthly": 226
+      "monthly": 233
     },
     "37": {
       "id": 37,
       "name": "Aruppukottai -2",
       "agm": "Venkatesh",
-      "overall": 1250,
+      "overall": 1257,
       "star_rating": 5.0,
-      "monthly": 112
+      "monthly": 122
     },
     "8": {
       "id": 8,
       "name": "Valliyur-1",
       "agm": "John",
-      "overall": 1482,
+      "overall": 1485,
       "star_rating": 4.8,
-      "monthly": 46
+      "monthly": 48
     },
     "10": {
       "id": 10,
       "name": "Anjugramam-1",
       "agm": "John",
-      "overall": 950,
+      "overall": 948,
       "star_rating": 4.9,
-      "monthly": 62
+      "monthly": 68
     },
     "15": {
       "id": 15,
@@ -284,17 +284,17 @@
       "id": 27,
       "name": "Ramnad-2",
       "agm": "Seenivasan",
-      "overall": 233,
+      "overall": 234,
       "star_rating": 4.9,
-      "monthly": 148
+      "monthly": 151
     },
     "30": {
       "id": 30,
       "name": "Surandai-1",
       "agm": "Muthuselvam",
-      "overall": 2871,
+      "overall": 2879,
       "star_rating": 4.9,
-      "monthly": 1641
+      "monthly": 1646
     },
     "38": {
       "id": 38,
@@ -52249,263 +52249,346 @@
     },
     "2026-11-26": {
       "1": {
-        "total_snap": 8785,
-        "daily_count": 4,
-        "monthly": 286,
+        "total_snap": 8784,
+        "daily_count": 8,
+        "raw_delta": 3,
+        "has_deletion": false,
+        "monthly": 296,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "2": {
-        "total_snap": 7050,
-        "daily_count": 2,
-        "monthly": 83,
+        "total_snap": 7045,
+        "daily_count": 9,
+        "raw_delta": -3,
+        "has_deletion": true,
+        "monthly": 82,
         "star_rating": 4.8,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "3": {
-        "total_snap": 1643,
-        "daily_count": 5,
-        "monthly": 73,
+        "total_snap": 1637,
+        "daily_count": 6,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 70,
         "star_rating": 5.0,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "4": {
         "total_snap": 652,
-        "daily_count": 0,
-        "monthly": 42,
+        "daily_count": 3,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 43,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "5": {
         "total_snap": 1252,
         "daily_count": 0,
-        "monthly": 21,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 22,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "6": {
-        "total_snap": 2324,
-        "daily_count": 0,
-        "monthly": 45,
+        "total_snap": 2323,
+        "daily_count": 2,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 44,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "7": {
-        "total_snap": 5438,
-        "daily_count": 0,
-        "monthly": 222,
+        "total_snap": 5434,
+        "daily_count": 4,
+        "raw_delta": -4,
+        "has_deletion": true,
+        "monthly": 227,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "8": {
-        "total_snap": 1481,
-        "daily_count": 3,
-        "monthly": 45,
+        "total_snap": 1477,
+        "daily_count": 2,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 42,
         "star_rating": 4.8,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "9": {
-        "total_snap": 1452,
-        "daily_count": 2,
-        "monthly": 123,
+        "total_snap": 1450,
+        "daily_count": 0,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 121,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "10": {
-        "total_snap": 950,
-        "daily_count": 4,
-        "monthly": 62,
+        "total_snap": 946,
+        "daily_count": 10,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 61,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "11": {
         "total_snap": 3688,
-        "daily_count": 0,
-        "monthly": 98,
+        "daily_count": 4,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 99,
         "star_rating": 4.8,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "12": {
         "total_snap": 1305,
         "daily_count": 0,
+        "raw_delta": 0,
+        "has_deletion": false,
         "monthly": 21,
         "star_rating": 4.7,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "13": {
-        "total_snap": 1238,
-        "daily_count": 1,
-        "monthly": 15,
+        "total_snap": 1236,
+        "daily_count": 2,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 13,
         "star_rating": 4.8,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "14": {
         "total_snap": 422,
-        "daily_count": 0,
+        "daily_count": 1,
+        "raw_delta": 0,
+        "has_deletion": false,
         "monthly": 27,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "15": {
         "total_snap": 499,
         "daily_count": 0,
+        "raw_delta": 0,
+        "has_deletion": false,
         "monthly": 16,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "16": {
         "total_snap": 456,
         "daily_count": 0,
+        "raw_delta": 0,
+        "has_deletion": false,
         "monthly": 15,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "17": {
-        "total_snap": 1065,
-        "daily_count": 0,
-        "monthly": 39,
+        "total_snap": 1064,
+        "daily_count": 1,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 38,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "18": {
-        "total_snap": 3059,
-        "daily_count": 1,
-        "monthly": 34,
+        "total_snap": 3058,
+        "daily_count": 3,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 33,
         "star_rating": 4.7,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "19": {
-        "total_snap": 3042,
-        "daily_count": 7,
-        "monthly": 145,
+        "total_snap": 3032,
+        "daily_count": 10,
+        "raw_delta": -3,
+        "has_deletion": true,
+        "monthly": 135,
         "star_rating": 4.8,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "20": {
-        "total_snap": 1856,
-        "daily_count": 5,
-        "monthly": 198,
+        "total_snap": 1850,
+        "daily_count": 16,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 192,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "21": {
-        "total_snap": 859,
-        "daily_count": 2,
-        "monthly": 71,
+        "total_snap": 855,
+        "daily_count": 3,
+        "raw_delta": -2,
+        "has_deletion": true,
+        "monthly": 67,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "22": {
-        "total_snap": 821,
-        "daily_count": 0,
-        "monthly": 55,
+        "total_snap": 820,
+        "daily_count": 1,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 54,
         "star_rating": 4.8,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "23": {
-        "total_snap": 1107,
-        "daily_count": 0,
-        "monthly": 31,
+        "total_snap": 1105,
+        "daily_count": 1,
+        "raw_delta": -2,
+        "has_deletion": true,
+        "monthly": 29,
         "star_rating": 4.8,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "24": {
-        "total_snap": 1524,
-        "daily_count": 3,
-        "monthly": 216,
+        "total_snap": 1519,
+        "daily_count": 1,
+        "raw_delta": -2,
+        "has_deletion": true,
+        "monthly": 143,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "25": {
-        "total_snap": 1350,
+        "total_snap": 1344,
         "daily_count": 3,
-        "monthly": 71,
+        "raw_delta": -3,
+        "has_deletion": true,
+        "monthly": 69,
         "star_rating": 5.0,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "26": {
-        "total_snap": 232,
-        "daily_count": 3,
-        "monthly": 36,
+        "total_snap": 229,
+        "daily_count": 0,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 33,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "27": {
-        "total_snap": 6653,
-        "daily_count": 0,
-        "monthly": 148,
+        "total_snap": 6657,
+        "daily_count": 2,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 150,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "28": {
-        "total_snap": 4560,
-        "daily_count": 0,
-        "monthly": 157,
+        "total_snap": 4553,
+        "daily_count": 16,
+        "raw_delta": -11,
+        "has_deletion": true,
+        "monthly": 153,
         "star_rating": 5.0,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "29": {
-        "total_snap": 2865,
+        "total_snap": 2862,
         "daily_count": 3,
-        "monthly": 140,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 137,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "30": {
-        "total_snap": 1288,
-        "daily_count": 3,
-        "monthly": 58,
+        "total_snap": 1284,
+        "daily_count": 0,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 54,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "31": {
-        "total_snap": 884,
-        "daily_count": 1,
-        "monthly": 42,
+        "total_snap": 883,
+        "daily_count": 3,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 41,
         "star_rating": 4.9,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "32": {
-        "total_snap": 2596,
-        "daily_count": 1,
-        "monthly": 97,
+        "total_snap": 2594,
+        "daily_count": 5,
+        "raw_delta": -1,
+        "has_deletion": true,
+        "monthly": 100,
         "star_rating": 4.8,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "33": {
         "total_snap": 2397,
-        "daily_count": 0,
-        "monthly": 26,
+        "daily_count": 4,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 28,
         "star_rating": 4.8,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "34": {
         "total_snap": 1996,
-        "daily_count": 0,
-        "monthly": 45,
+        "daily_count": 4,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 48,
         "star_rating": 4.9,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "35": {
-        "total_snap": 2312,
-        "daily_count": 3,
+        "total_snap": 2309,
+        "daily_count": 2,
+        "raw_delta": 0,
+        "has_deletion": false,
         "monthly": 43,
         "star_rating": 4.8,
-        "method": "delta"
+        "yesterday_reviews": 0
       },
       "36": {
-        "total_snap": 1248,
-        "daily_count": 0,
-        "monthly": 67,
+        "total_snap": 1246,
+        "daily_count": 3,
+        "raw_delta": -2,
+        "has_deletion": true,
+        "monthly": 66,
         "star_rating": 5.0,
-        "method": "scroll"
+        "yesterday_reviews": 0
       },
       "37": {
-        "total_snap": 1510,
-        "daily_count": 1,
-        "monthly": 112,
+        "total_snap": 1509,
+        "daily_count": 4,
+        "raw_delta": 0,
+        "has_deletion": false,
+        "monthly": 116,
         "star_rating": 4.8,
-        "method": "delta"
+        "yesterday_reviews": 0
+      },
+      "38": {
+        "total_snap": 4,
+        "daily_count": 0,
+        "raw_delta": -1506,
+        "has_deletion": true,
+        "monthly": 4,
+        "star_rating": 5.0,
+        "yesterday_reviews": 0
       }
     },
     "2026-11-27": {
@@ -52775,9 +52858,295 @@
         "star_rating": 4.8,
         "method": "scroll"
       }
+    },
+    "2026-11-28": {
+      "1": {
+        "total_snap": 8800,
+        "daily_count": 11,
+        "monthly": 305,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "2": {
+        "total_snap": 7060,
+        "daily_count": 9,
+        "monthly": 100,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "3": {
+        "total_snap": 1645,
+        "daily_count": 1,
+        "monthly": 76,
+        "star_rating": 5.0,
+        "method": "delta"
+      },
+      "4": {
+        "total_snap": 653,
+        "daily_count": 0,
+        "monthly": 46,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "5": {
+        "total_snap": 1253,
+        "daily_count": 1,
+        "monthly": 22,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "6": {
+        "total_snap": 2326,
+        "daily_count": 2,
+        "monthly": 49,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "7": {
+        "total_snap": 5452,
+        "daily_count": 6,
+        "monthly": 240,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "8": {
+        "total_snap": 1485,
+        "daily_count": 3,
+        "monthly": 48,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "9": {
+        "total_snap": 1453,
+        "daily_count": 0,
+        "monthly": 122,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "10": {
+        "total_snap": 948,
+        "daily_count": 0,
+        "monthly": 68,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "11": {
+        "total_snap": 18,
+        "daily_count": 3,
+        "monthly": 105,
+        "star_rating": 5.0,
+        "method": "delta"
+      },
+      "12": {
+        "total_snap": 3691,
+        "daily_count": 2,
+        "monthly": 2407,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "13": {
+        "total_snap": 1306,
+        "daily_count": 0,
+        "monthly": 84,
+        "star_rating": 4.7,
+        "method": "scroll"
+      },
+      "14": {
+        "total_snap": 1241,
+        "daily_count": 1,
+        "monthly": 847,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "15": {
+        "total_snap": 422,
+        "daily_count": 0,
+        "monthly": 16,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "16": {
+        "total_snap": 499,
+        "daily_count": 0,
+        "monthly": 58,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "17": {
+        "total_snap": 456,
+        "daily_count": 0,
+        "monthly": 40,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "18": {
+        "total_snap": 1061,
+        "daily_count": 0,
+        "monthly": 36,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "19": {
+        "total_snap": 3062,
+        "daily_count": 2,
+        "monthly": 168,
+        "star_rating": 4.7,
+        "method": "delta"
+      },
+      "20": {
+        "total_snap": 3053,
+        "daily_count": 5,
+        "monthly": 1406,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "21": {
+        "total_snap": 1864,
+        "daily_count": 4,
+        "monthly": 1077,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "22": {
+        "total_snap": 866,
+        "daily_count": 6,
+        "monthly": 101,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "23": {
+        "total_snap": 824,
+        "daily_count": 1,
+        "monthly": 33,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "24": {
+        "total_snap": 1110,
+        "daily_count": 3,
+        "monthly": 217,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "25": {
+        "total_snap": 1531,
+        "daily_count": 2,
+        "monthly": 252,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "26": {
+        "total_snap": 1354,
+        "daily_count": 2,
+        "monthly": 1155,
+        "star_rating": 5.0,
+        "method": "delta"
+      },
+      "27": {
+        "total_snap": 234,
+        "daily_count": 1,
+        "monthly": 151,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "28": {
+        "total_snap": 6656,
+        "daily_count": 3,
+        "monthly": 2269,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "29": {
+        "total_snap": 4562,
+        "daily_count": 0,
+        "monthly": 1839,
+        "star_rating": 5.0,
+        "method": "scroll"
+      },
+      "30": {
+        "total_snap": 2879,
+        "daily_count": 8,
+        "monthly": 1646,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "31": {
+        "total_snap": 1290,
+        "daily_count": 1,
+        "monthly": 450,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "32": {
+        "total_snap": 887,
+        "daily_count": 2,
+        "monthly": 103,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "33": {
+        "total_snap": 2600,
+        "daily_count": 3,
+        "monthly": 233,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "34": {
+        "total_snap": 2398,
+        "daily_count": 1,
+        "monthly": 451,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "35": {
+        "total_snap": 2004,
+        "daily_count": 5,
+        "monthly": 47,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "36": {
+        "total_snap": 2316,
+        "daily_count": 1,
+        "monthly": 1138,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "37": {
+        "total_snap": 1257,
+        "daily_count": 7,
+        "monthly": 122,
+        "star_rating": 5.0,
+        "method": "delta"
+      },
+      "38": {
+        "total_snap": 1510,
+        "daily_count": 0,
+        "monthly": 0,
+        "star_rating": 4.8,
+        "method": "scroll"
+      }
     }
   },
   "logs": [
+    {
+      "ran_at": "2026-11-28T23:52:34.207333+00:00",
+      "snap_date": "2026-11-28",
+      "baseline_date": "2026-11-27",
+      "success": 38,
+      "failed": 0,
+      "failed_names": []
+    },
+    {
+      "ran_at": "2026-11-28T14:12:54.537602+00:00",
+      "snap_date": "2026-11-26",
+      "baseline_date": "2026-11-25",
+      "success": 38,
+      "failed": 0,
+      "failed_names": [],
+      "total_reviews": 136,
+      "source": "Jre.xlsx (rev.sh)"
+    },
     {
       "ran_at": "2026-11-28T01:34:02.868271+00:00",
       "snap_date": "2026-11-27",
@@ -53193,25 +53562,7 @@
       "success": 37,
       "failed": 0,
       "failed_names": []
-    },
-    {
-      "ran_at": "2026-10-27T00:58:02.548224+00:00",
-      "snap_date": "2026-10-26",
-      "baseline_date": "2026-10-25",
-      "success": 37,
-      "failed": 0,
-      "failed_names": [],
-      "total_reviews": 110,
-      "source": "Jre.xlsx (rev.sh)"
-    },
-    {
-      "ran_at": "2026-10-26T22:49:34.534988+00:00",
-      "snap_date": "2026-10-26",
-      "baseline_date": "2026-10-25",
-      "success": 37,
-      "failed": 0,
-      "failed_names": []
     }
   ],
-  "last_updated": "2026-11-28T01:34:02.868271+00:00"
+  "last_updated": "2026-11-28T23:52:34.207333+00:00"
 }
