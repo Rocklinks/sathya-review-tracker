@@ -4,31 +4,31 @@
       "id": 1,
       "name": "Tuticorin-1",
       "agm": "Siva",
-      "overall": 8849,
+      "overall": 8862,
       "star_rating": 4.9,
-      "monthly": 32
+      "monthly": 45
     },
     "7": {
       "id": 7,
       "name": "Tirunelveli-1",
       "agm": "John",
-      "overall": 5462,
+      "overall": 5465,
       "star_rating": 4.9,
-      "monthly": 0
+      "monthly": 3
     },
     "28": {
       "id": 28,
       "name": "Thenkasi",
       "agm": "Muthuselvam",
-      "overall": 6670,
+      "overall": 6674,
       "star_rating": 4.9,
-      "monthly": 9
+      "monthly": 13
     },
     "18": {
       "id": 18,
       "name": "Karungal-1",
       "agm": "Jeeva",
-      "overall": 1076,
+      "overall": 1075,
       "star_rating": 4.9,
       "monthly": 14
     },
@@ -36,17 +36,17 @@
       "id": 20,
       "name": "Ramnad",
       "agm": "Seenivasan",
-      "overall": 3069,
+      "overall": 3071,
       "star_rating": 4.8,
-      "monthly": 9
+      "monthly": 11
     },
     "25": {
       "id": 25,
       "name": "Sankarankovil-1",
       "agm": "Seenivasan",
-      "overall": 1549,
+      "overall": 1551,
       "star_rating": 4.9,
-      "monthly": 11
+      "monthly": 13
     },
     "2": {
       "id": 2,
@@ -68,17 +68,17 @@
       "id": 32,
       "name": "Sengottai-1",
       "agm": "Muthuselvam",
-      "overall": 892,
+      "overall": 893,
       "star_rating": 4.9,
-      "monthly": 4
+      "monthly": 5
     },
     "34": {
       "id": 34,
       "name": "Virudhunagar",
       "agm": "Venkatesh",
-      "overall": 2403,
+      "overall": 2404,
       "star_rating": 4.8,
-      "monthly": 0
+      "monthly": 1
     },
     "14": {
       "id": 14,
@@ -92,65 +92,65 @@
       "id": 19,
       "name": "Kovilpatti",
       "agm": "Seenivasan",
-      "overall": 3070,
+      "overall": 3075,
       "star_rating": 4.7,
-      "monthly": 5
+      "monthly": 10
     },
     "26": {
       "id": 26,
       "name": "Kayathar-1",
       "agm": "Seenivasan",
-      "overall": 1367,
+      "overall": 1369,
       "star_rating": 5.0,
-      "monthly": 5
+      "monthly": 7
     },
     "29": {
       "id": 29,
       "name": "Thenkasi-2",
       "agm": "Muthuselvam",
-      "overall": 4583,
+      "overall": 4586,
       "star_rating": 5.0,
-      "monthly": 15
+      "monthly": 18
     },
     "35": {
       "id": 35,
       "name": "Virudhunagar-2",
       "agm": "Venkatesh",
-      "overall": 2009,
+      "overall": 2010,
       "star_rating": 4.9,
-      "monthly": 4
+      "monthly": 5
     },
     "36": {
       "id": 36,
       "name": "Aruppukottai",
       "agm": "Venkatesh",
-      "overall": 2321,
+      "overall": 2323,
       "star_rating": 4.8,
-      "monthly": 1
+      "monthly": 3
     },
     "4": {
       "id": 4,
       "name": "Thisayanvilai-1",
       "agm": "Siva",
-      "overall": 668,
+      "overall": 670,
       "star_rating": 4.9,
-      "monthly": 8
+      "monthly": 10
     },
     "3": {
       "id": 3,
       "name": "Thiruchendur-1",
       "agm": "Siva",
-      "overall": 1653,
+      "overall": 1657,
       "star_rating": 5.0,
-      "monthly": 5
+      "monthly": 9
     },
     "12": {
       "id": 12,
       "name": "Nagercoil",
       "agm": "Jeeva",
-      "overall": 3702,
+      "overall": 3709,
       "star_rating": 4.8,
-      "monthly": 4
+      "monthly": 11
     },
     "17": {
       "id": 17,
@@ -164,33 +164,33 @@
       "id": 21,
       "name": "Paramakudi",
       "agm": "Seenivasan",
-      "overall": 1892,
+      "overall": 1894,
       "star_rating": 4.9,
-      "monthly": 15
+      "monthly": 17
     },
     "31": {
       "id": 31,
       "name": "Puliyankudi-1",
       "agm": "Muthuselvam",
-      "overall": 1301,
+      "overall": 1302,
       "star_rating": 4.9,
-      "monthly": 7
+      "monthly": 8
     },
     "5": {
       "id": 5,
       "name": "Eral-2",
       "agm": "Siva",
-      "overall": 1253,
+      "overall": 1254,
       "star_rating": 4.9,
-      "monthly": 0
+      "monthly": 1
     },
     "6": {
       "id": 6,
       "name": "Udankudi",
       "agm": "Siva",
-      "overall": 2335,
+      "overall": 2337,
       "star_rating": 4.9,
-      "monthly": 5
+      "monthly": 7
     },
     "11": {
       "id": 11,
@@ -204,9 +204,9 @@
       "id": 13,
       "name": "Marthandam",
       "agm": "Jeeva",
-      "overall": 1310,
+      "overall": 1311,
       "star_rating": 4.7,
-      "monthly": 3
+      "monthly": 4
     },
     "16": {
       "id": 16,
@@ -220,17 +220,17 @@
       "id": 22,
       "name": "Sayalkudi-1",
       "agm": "Seenivasan",
-      "overall": 887,
+      "overall": 890,
       "star_rating": 4.9,
-      "monthly": 9
+      "monthly": 12
     },
     "23": {
       "id": 23,
       "name": "Villathikullam",
       "agm": "Seenivasan",
-      "overall": 829,
+      "overall": 830,
       "star_rating": 4.8,
-      "monthly": 2
+      "monthly": 3
     },
     "24": {
       "id": 24,
@@ -244,9 +244,9 @@
       "id": 33,
       "name": "Rajapalayam",
       "agm": "Muthuselvam",
-      "overall": 2619,
+      "overall": 2623,
       "star_rating": 4.8,
-      "monthly": 11
+      "monthly": 15
     },
     "37": {
       "id": 37,
@@ -260,7 +260,7 @@
       "id": 8,
       "name": "Valliyur-1",
       "agm": "John",
-      "overall": 1487,
+      "overall": 1486,
       "star_rating": 4.8,
       "monthly": 1
     },
@@ -268,41 +268,41 @@
       "id": 10,
       "name": "Anjugramam-1",
       "agm": "John",
-      "overall": 952,
+      "overall": 955,
       "star_rating": 4.9,
-      "monthly": 4
+      "monthly": 7
     },
     "15": {
       "id": 15,
       "name": "Colachel-1",
       "agm": "Jeeva",
-      "overall": 424,
+      "overall": 428,
       "star_rating": 4.9,
-      "monthly": 0
+      "monthly": 4
     },
     "27": {
       "id": 27,
       "name": "Ramnad-2",
       "agm": "Seenivasan",
-      "overall": 247,
+      "overall": 260,
       "star_rating": 4.9,
-      "monthly": 13
+      "monthly": 26
     },
     "30": {
       "id": 30,
       "name": "Surandai-1",
       "agm": "Muthuselvam",
-      "overall": 2904,
+      "overall": 2908,
       "star_rating": 4.9,
-      "monthly": 13
+      "monthly": 17
     },
     "38": {
       "id": 38,
       "name": "Sivakasi",
       "agm": "Venkatesh",
-      "overall": 1510,
+      "overall": 1511,
       "star_rating": 4.8,
-      "monthly": 0
+      "monthly": 1
     }
   },
   "daily": {
@@ -54198,9 +54198,285 @@
         "star_rating": 4.8,
         "method": "scroll"
       }
+    },
+    "2026-12-04": {
+      "1": {
+        "total_snap": 8862,
+        "daily_count": 13,
+        "monthly": 45,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "2": {
+        "total_snap": 7076,
+        "daily_count": 0,
+        "monthly": 4,
+        "star_rating": 4.8,
+        "method": "scroll"
+      },
+      "3": {
+        "total_snap": 1657,
+        "daily_count": 4,
+        "monthly": 9,
+        "star_rating": 5.0,
+        "method": "delta"
+      },
+      "4": {
+        "total_snap": 670,
+        "daily_count": 2,
+        "monthly": 10,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "5": {
+        "total_snap": 1254,
+        "daily_count": 1,
+        "monthly": 1,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "6": {
+        "total_snap": 2337,
+        "daily_count": 2,
+        "monthly": 7,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "7": {
+        "total_snap": 5465,
+        "daily_count": 3,
+        "monthly": 3,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "8": {
+        "total_snap": 1486,
+        "daily_count": 0,
+        "monthly": 1,
+        "star_rating": 4.8,
+        "method": "scroll"
+      },
+      "9": {
+        "total_snap": 1460,
+        "daily_count": 0,
+        "monthly": 4,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "10": {
+        "total_snap": 955,
+        "daily_count": 3,
+        "monthly": 7,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "11": {
+        "total_snap": 26,
+        "daily_count": 0,
+        "monthly": 7,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "12": {
+        "total_snap": 3709,
+        "daily_count": 7,
+        "monthly": 11,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "13": {
+        "total_snap": 1311,
+        "daily_count": 1,
+        "monthly": 4,
+        "star_rating": 4.7,
+        "method": "delta"
+      },
+      "14": {
+        "total_snap": 1251,
+        "daily_count": 0,
+        "monthly": 5,
+        "star_rating": 4.8,
+        "method": "scroll"
+      },
+      "15": {
+        "total_snap": 428,
+        "daily_count": 4,
+        "monthly": 4,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "16": {
+        "total_snap": 501,
+        "daily_count": 0,
+        "monthly": 1,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "17": {
+        "total_snap": 457,
+        "daily_count": 0,
+        "monthly": 1,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "18": {
+        "total_snap": 1075,
+        "daily_count": 0,
+        "monthly": 14,
+        "star_rating": 4.9,
+        "method": "scroll"
+      },
+      "19": {
+        "total_snap": 3075,
+        "daily_count": 5,
+        "monthly": 10,
+        "star_rating": 4.7,
+        "method": "delta"
+      },
+      "20": {
+        "total_snap": 3071,
+        "daily_count": 2,
+        "monthly": 11,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "21": {
+        "total_snap": 1894,
+        "daily_count": 2,
+        "monthly": 17,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "22": {
+        "total_snap": 890,
+        "daily_count": 3,
+        "monthly": 12,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "23": {
+        "total_snap": 830,
+        "daily_count": 1,
+        "monthly": 3,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "24": {
+        "total_snap": 1117,
+        "daily_count": 0,
+        "monthly": 6,
+        "star_rating": 4.8,
+        "method": "scroll"
+      },
+      "25": {
+        "total_snap": 1551,
+        "daily_count": 2,
+        "monthly": 13,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "26": {
+        "total_snap": 1369,
+        "daily_count": 2,
+        "monthly": 7,
+        "star_rating": 5.0,
+        "method": "delta"
+      },
+      "27": {
+        "total_snap": 260,
+        "daily_count": 13,
+        "monthly": 26,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "28": {
+        "total_snap": 6674,
+        "daily_count": 4,
+        "monthly": 13,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "29": {
+        "total_snap": 4586,
+        "daily_count": 3,
+        "monthly": 18,
+        "star_rating": 5.0,
+        "method": "delta"
+      },
+      "30": {
+        "total_snap": 2908,
+        "daily_count": 4,
+        "monthly": 17,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "31": {
+        "total_snap": 1302,
+        "daily_count": 1,
+        "monthly": 8,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "32": {
+        "total_snap": 893,
+        "daily_count": 1,
+        "monthly": 5,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "33": {
+        "total_snap": 2623,
+        "daily_count": 4,
+        "monthly": 15,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "34": {
+        "total_snap": 2404,
+        "daily_count": 1,
+        "monthly": 1,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "35": {
+        "total_snap": 2010,
+        "daily_count": 1,
+        "monthly": 5,
+        "star_rating": 4.9,
+        "method": "delta"
+      },
+      "36": {
+        "total_snap": 2323,
+        "daily_count": 2,
+        "monthly": 3,
+        "star_rating": 4.8,
+        "method": "delta"
+      },
+      "37": {
+        "total_snap": 1262,
+        "daily_count": 0,
+        "monthly": 1,
+        "star_rating": 5.0,
+        "method": "scroll"
+      },
+      "38": {
+        "total_snap": 1511,
+        "daily_count": 1,
+        "monthly": 1,
+        "star_rating": 4.8,
+        "method": "delta"
+      }
     }
   },
   "logs": [
+    {
+      "ran_at": "2026-12-05T01:13:24.264198+00:00",
+      "snap_date": "2026-12-04",
+      "baseline_date": "2026-12-03",
+      "success": 38,
+      "failed": 0,
+      "failed_names": []
+    },
     {
       "ran_at": "2026-12-03T19:49:23.492988+00:00",
       "snap_date": "2026-12-03",
@@ -54620,17 +54896,7 @@
       "success": 37,
       "failed": 0,
       "failed_names": []
-    },
-    {
-      "ran_at": "2026-10-30T03:33:56.977650+00:00",
-      "snap_date": "2026-10-29",
-      "baseline_date": "2026-10-28",
-      "success": 37,
-      "failed": 0,
-      "failed_names": [],
-      "total_reviews": 139,
-      "source": "Jre.xlsx (rev.sh)"
     }
   ],
-  "last_updated": "2026-12-03T19:49:23.492988+00:00"
+  "last_updated": "2026-12-05T01:13:24.264198+00:00"
 }
