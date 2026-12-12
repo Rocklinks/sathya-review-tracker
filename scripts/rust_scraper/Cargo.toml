@@ -1,0 +1,13 @@
+[package]
+name = "sathya-review-scraper-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust alternate to scripts/scraper.py: backfills missed Google-review dates"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+playwright-rs = "0.22"
+regex = "1"
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }

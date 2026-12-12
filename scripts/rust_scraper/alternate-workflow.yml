@@ -1,0 +1,45 @@
+# Copy this file to .github/workflows/rust-scraper.yml to enable the Rust
+# alternate scraper. It shares the concurrency group with scraper.yml so the
+# Python and Rust jobs never push at the same time.
+name: Alternate Scrape (Rust)
+
+on:
+  schedule:
+    - cron: '47 */6 * * *'   # offset from the Python job by 30 minutes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scraper-push
+  cancel-in-progress: false
+
+jobs:
+  scrape-rust:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: scripts/rust_scraper
+      - name: Install browser
+        run: cargo run --release --manifest-path scripts/rust_scraper/Cargo.toml --example install-browsers
+      - name: Scrape (Rust, backfills missed days)
+        run: cargo run --release --manifest-path scripts/rust_scraper/Cargo.toml -- --repo .
+      - name: Commit results
+        run: |
+          git config user.name "scraper-bot"
+          git config user.email "bot@sathya"
+          git add docs/data/ data/
+          if git diff --cached --quiet; then
+            echo "No data changes - nothing to commit"
+            exit 0
+          fi
+          SNAP=$(python3 -c "import json; d=json.load(open('docs/data/reviews.json')); print((d.get('logs') or [{}])[0].get('snap_date') or 'unknown')")
+          git commit -m "scrape-rs $SNAP"
+          git fetch origin main
+          git rebase origin/main
+          git push origin main
