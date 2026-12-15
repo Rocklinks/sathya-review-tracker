@@ -1,7 +1,15 @@
 name: Daily Scrape
 on:
+  # GitHub often delays (or drops entirely) scheduled runs, especially on
+  # popular minutes. Several off-peak slots per day make sure a missed slot is
+  # covered by the next one. The scraper is idempotent: once a day has been
+  # recorded, later runs in the same day exit without changing any data.
   schedule:
-    - cron: '30 18 * * *'   # 12:00 AM IST = 18:30 UTC
+    - cron: '17 17 * * *'   # 22:47 IST  - early guard
+    - cron: '43 18 * * *'   # 00:13 IST  - primary (midnight IST) slot
+    - cron: '23 20 * * *'   # 01:53 IST  - retry if the primary slot was delayed
+    - cron: '37 02 * * *'   # 08:07 IST  - morning catch-up
+    - cron: '13 08 * * *'   # 13:43 IST  - last-chance catch-up
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,4 +30,13 @@ jobs:
           git config user.name "scraper-bot"
           git config user.email "bot@sathya"
           git add docs/data/ data/
-          git diff --cached --quiet || (git commit -m "scrape $(date -u +%Y-%m-%d)" && git fetch origin main && git push --force-with-lease origin main)
+          if git diff --cached --quiet; then
+            echo "No data changes - nothing to commit"
+          else
+            git commit -m "scrape $(date -u +%Y-%m-%d)"
+            # Rebase onto the latest main instead of force-pushing: a manual
+            # commit or the keepalive job may have advanced the branch meanwhile.
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
