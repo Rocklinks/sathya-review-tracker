@@ -58834,6 +58834,16 @@
   },
   "logs": [
     {
+      "ran_at": "2026-12-21T09:56:43.954763+00:00",
+      "snap_date": "2026-12-20",
+      "baseline_date": "2026-12-19",
+      "success": 38,
+      "failed": 0,
+      "failed_names": [],
+      "total_reviews": 98,
+      "source": "Jre.xlsx (rev.sh)"
+    },
+    {
       "ran_at": "2026-12-21T09:54:56.397302+00:00",
       "snap_date": "2026-12-20",
       "baseline_date": "2026-12-19",
@@ -59238,15 +59248,7 @@
       "success": 37,
       "failed": 0,
       "failed_names": []
-    },
-    {
-      "ran_at": "2026-11-10T01:43:22.483431+00:00",
-      "snap_date": "2026-11-09",
-      "baseline_date": "2026-11-08",
-      "success": 37,
-      "failed": 0,
-      "failed_names": []
     }
   ],
-  "last_updated": "2026-12-21T09:54:56.397347+00:00"
+  "last_updated": "2026-12-21T09:56:43.954788+00:00"
 }
